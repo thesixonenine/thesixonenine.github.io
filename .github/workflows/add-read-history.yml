@@ -1,3 +1,4 @@
+# Disabled
 name: add-read-history
 on:
   workflow_dispatch:
