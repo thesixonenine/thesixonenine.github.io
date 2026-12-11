@@ -7,6 +7,6 @@
     "directory": "./public"
   },
   "vars": {
-    "HUGO_VERSION": "extended_0.170.1"
+    "HUGO_VERSION": "extended_0.172.0"
   }
 }
