@@ -1,5 +1,6 @@
 * text=auto
 
+*.txt text eol=lf
 *.go text eol=lf
 *.html text eol=lf
 *.ics text eol=crlf
@@ -14,7 +15,10 @@
 *.yml text eol=lf
 *.yaml text eol=lf
 
+*.sh text eol=lf
+
+.gitattributes text eol=lf
+
 *.ico binary
 *.png binary
 *.jpg binary
-
