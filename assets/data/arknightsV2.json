@@ -15208,5 +15208,105 @@
 		"isNew": false,
 		"gachaTs": "1794619873028",
 		"pos": 0
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_484_robrta",
+		"charName": "罗比菈塔",
+		"rarity": 3,
+		"isNew": false,
+		"gachaTs": "1796642043482",
+		"pos": 0
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_149_scave",
+		"charName": "清道夫",
+		"rarity": 3,
+		"isNew": false,
+		"gachaTs": "1796642043482",
+		"pos": 1
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_469_indigo",
+		"charName": "深靛",
+		"rarity": 3,
+		"isNew": false,
+		"gachaTs": "1796642043482",
+		"pos": 2
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_199_yak",
+		"charName": "角峰",
+		"rarity": 3,
+		"isNew": false,
+		"gachaTs": "1796642043482",
+		"pos": 3
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_278_orchid",
+		"charName": "梓兰",
+		"rarity": 2,
+		"isNew": false,
+		"gachaTs": "1796642043482",
+		"pos": 4
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_4152_morphs",
+		"charName": "莫菲丝",
+		"rarity": 5,
+		"isNew": true,
+		"gachaTs": "1796642043482",
+		"pos": 5
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_366_acdrop",
+		"charName": "酸糖",
+		"rarity": 3,
+		"isNew": false,
+		"gachaTs": "1796642043482",
+		"pos": 6
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_4041_chnut",
+		"charName": "褐果",
+		"rarity": 3,
+		"isNew": false,
+		"gachaTs": "1796642043482",
+		"pos": 7
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_284_spot",
+		"charName": "斑点",
+		"rarity": 2,
+		"isNew": false,
+		"gachaTs": "1796642043482",
+		"pos": 8
+	},
+	{
+		"poolId": "SINGLE_80_0_1",
+		"poolName": "惊奇幻想夜",
+		"charId": "char_337_utage",
+		"charName": "宴",
+		"rarity": 3,
+		"isNew": false,
+		"gachaTs": "1796642043482",
+		"pos": 9
 	}
 ]
