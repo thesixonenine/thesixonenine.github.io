@@ -118,8 +118,12 @@ git config pull.rebase true
 *.jsx text eol=lf
 *.ts text eol=lf
 *.tsx text eol=lf
+*.mjs text eol=lf
 *.nix text eol=lf
 *.svg text eol=lf
+*.sql text eol=lf
+*.http text eol=lf
+*.imports text eol=lf
 
 # config
 *.xml text eol=lf
@@ -129,9 +133,12 @@ git config pull.rebase true
 *.properties text eol=lf
 /.gitattributes text eol=lf
 /.gitignore text eol=lf
+/.dockerignore text eol=lf
 *.json text eol=lf
 *.jsonc text eol=lf
 *.pro text eol=lf
+
+Dockerfile text eol=lf
 
 # framework
 bun.lock text eol=lf
@@ -139,6 +146,7 @@ Cargo.lock text eol=lf
 
 # document
 *.md text eol=lf
+*.adoc text eol=lf
 
 # Linux start script should use lf
 /gradlew text eol=lf
