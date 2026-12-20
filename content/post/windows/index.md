@@ -1,7 +1,7 @@
 ---
 title: "windows"
 date: 2023-07-21T10:14:26
-lastmod: 2025-10-14T10:16:40
+lastmod: 2026-12-20T10:40:40
 categories: ['Windows']
 keywords: windows
 description: Using Windows
@@ -582,6 +582,65 @@ sudo rm -rf /var/lib/docker
 sudo rm -rf /var/lib/containerd
 sudo rm /etc/apt/sources.list.d/docker.sources
 sudo rm /etc/apt/keyrings/docker.asc
+```
+
+#### Mihomo
+
+Use Systemd User Service
+
+创建文件
+
+```shell
+mkdir -p ~/.config/systemd/user
+touch ~/.config/systemd/user/mihomo.service
+```
+
+写入配置
+
+```shell
+[Unit]
+Description=MihomoService
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/mihomo -d %h/.config/mihomo
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target
+```
+
+立即启动 && 登录后自动启动
+
+```shell
+systemctl --user daemon-reload && systemctl --user enable --now mihomo.service
+```
+
+查看状态
+
+```shell
+systemctl --user status mihomo
+```
+
+实时日志
+
+```shell
+journalctl --user -u mihomo.service -f
+```
+
+管理命令
+
+```shell
+# Mihomo 实时日志
+alias mihomo-log='journalctl --user -u mihomo.service -n 100 -f'
+# Mihomo 管理
+alias mihomo-status='systemctl --user status mihomo'
+alias mihomo-restart='systemctl --user restart mihomo'
+alias mihomo-stop='systemctl --user stop mihomo'
+alias mihomo-start='systemctl --user start mihomo'
 ```
 
 ## Configure Environment
